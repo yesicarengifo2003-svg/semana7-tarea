@@ -1,0 +1,11 @@
+PRUEBA DE API REPORTES CIUDADANOS
+
+1. GET http://localhost:3000/reportes
+Resultado: Se obtienen 2 reportes en formato JSON. El servidor responde correctamente.
+
+2. POST http://localhost:3000/reportes 
+Datos enviados: {"tipo":"Infraestructura","descripcion":"Prueba"}
+Resultado: Status 201 Created. Se crea nuevo reporte con id: 3
+Se verificó que el servidor agrega datos correctamente.
+
+Conclusión: La API funciona correctamente para consultar y crear reportes.

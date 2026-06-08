@@ -1,0 +1,8 @@
+La importancia de que las comunidades registren reportes en una plataforma tecnológica es que permite tener un control organizado de las problemáticas ambientales.
+Cuando los ciudadanos pueden consultar las incidencias, hay más transparencia porque todos ven qué problemas existen y si ya fueron atendidos.
+Esto evita que las quejas se pierdan en papeles o mensajes que nadie lee.
+Además, con una API como la que hicimos en Postman, el proceso es más rápido y se puede acceder desde cualquier lugar.
+Las autoridades pueden tomar decisiones basadas en datos reales sobre qué zonas tienen más reportes.
+También ayuda a que la comunidad se sienta escuchada y participe en el cuidado del ambiente.
+Registrar reportes digitalmente reduce el tiempo de respuesta ante problemas como contaminación o tala de árboles.
+En conclusión, la tecnología facilita la comunicación entre comunidad y gobierno para mejorar el entorno.

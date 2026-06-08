@@ -1,0 +1,55 @@
+=== TALLER POSTMAN - REPORTES AMBIENTALES ===
+Estudiante: yesica 
+
+1. JSON QUE ENVIÉ CON POST:
+{
+  "tipo": "Ambiente",
+  "descripcion": "Acumulacion de residuos en zona comunitaria"
+}
+
+2. RESPUESTA DEL SERVIDOR POST - 201 Created:
+{
+  "tipo": "Ambiente",
+  "descripcion": "Acumulacion de residuos en zona comunitaria",
+  "id": 3
+}
+
+3. OTRO JSON ENVIADO CON POST:
+{
+  "tipo": "Ambiente",
+  "descripcion": "contenedores de basura desbordados en el centro"
+}
+
+4. RESPUESTA DEL SERVIDOR POST - 201 Created:
+{
+  "id": 4,
+  "tipo": "Ambiente",
+  "descripcion": "contenedores de basura desbordados en el centro"
+}
+
+5. PRUEBA GET - 200 OK:
+[pega aquí los 4 reportes que te salieron en Postman]
+
+    {
+        "id": 1,
+        "tipo": "Bache",
+        "descripcion": "Hueco grande en la calle 5",
+        "ubicacion": "Centro"
+    },
+    {
+        "id": 2,
+        "tipo": "Alumbrado",
+        "descripcion": "Lámpara dañada",
+        "ubicacion": "Norte"
+    },
+    {
+        "tipo": "Ambiente",
+        "descripcion": "Acumulacion de residuos en zona comunitaria",
+        "id": 3
+    },
+    {
+        "tipo": "Ambiente",
+        "descripcion": "contenedores de basura desbordados en el centro",
+        "id": 4
+    }
+]
