@@ -1,0 +1,9 @@
+1. Qué información muestra cada comando:
+
+- systeminfo: Muestra datos del sistema operativo como versión de Windows, tipo de arquitectura, memoria RAM instalada, fecha de instalación. Es la versión de Windows para "uname -a".
+
+- whoami: Muestra el nombre del usuario que está usando el sistema en este momento.
+
+2. Por qué es útil conocer información del sistema cuando se administra un servidor:
+
+Es útil porque permite saber qué versión del sistema operativo se está ejecutando para aplicar actualizaciones de seguridad correctas. También ayuda a diagnosticar problemas, verificar recursos como RAM y disco, y saber qué usuario tiene permisos para ejecutar comandos. Sin esta info no se puede mantener el servidor seguro ni estable.
