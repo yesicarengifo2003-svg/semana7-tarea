@@ -1,0 +1,3 @@
+1. Proteger contraseñas con claves fuertes y únicas
+2. No compartir credenciales ni datos personales
+3. Mantener software y sistema operativo actualizado
